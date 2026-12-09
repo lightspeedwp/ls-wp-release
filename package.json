@@ -22,7 +22,7 @@
     "validate:links": "node scripts/validate-links.js"
   },
   "devDependencies": {
-    "lefthook": "^1.5.0",
+    "lefthook": "^2.0.0",
     "markdownlint-cli": "^0.50.0"
   },
   "engines": {
