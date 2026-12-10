@@ -38,5 +38,8 @@
     "theme",
     "blocks",
     "lightspeedwp"
-  ]
+  ],
+  "overrides": {
+    "katex": "^0.18.2"
+  }
 }
